@@ -1,0 +1,216 @@
+06-07 17:48:27.690 127.0.0.1:54321       7300         main  WARN org.apache.hadoop.util.Shell: Did not find winutils.exe: {}
+java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+	at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:600)
+	at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:621)
+	at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:644)
+	at org.apache.hadoop.util.Shell.<clinit>(Shell.java:741)
+	at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:79)
+	at org.apache.hadoop.conf.Configuration.getStringCollection(Configuration.java:2268)
+	at water.persist.PersistHdfs.injectS3ASecurityCredentialProviders(PersistHdfs.java:94)
+	at water.persist.PersistHdfs.<clinit>(PersistHdfs.java:80)
+	at hex.security.KerberosExtension.onLocalNodeStarted(KerberosExtension.java:60)
+	at water.H2O.main(H2O.java:2446)
+	at water.H2OStarter.start(H2OStarter.java:22)
+	at water.H2OStarter.start(H2OStarter.java:51)
+	at water.H2OApp.main(H2OApp.java:12)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+	at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:520)
+	at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:491)
+	at org.apache.hadoop.util.Shell.<clinit>(Shell.java:568)
+	... 9 more
+06-07 18:20:25.290 127.0.0.1:54321       7300   5954678-18  WARN water.default: Workflow: AutoML: XGBoost is not available; skipping it.
+06-07 18:20:25.576 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.609 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.609 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.611 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.612 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.613 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.629 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.629 127.0.0.1:54321       7300       FJ-3-7  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.629 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.629 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:25.629 127.0.0.1:54321       7300      FJ-3-17  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:27.479 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: Reached maximum number of iterations 31!
+06-07 18:20:27.704 127.0.0.1:54321       7300      FJ-3-17  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:27.704 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:27.704 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:27.704 127.0.0.1:54321       7300       FJ-3-7  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:27.704 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:27.745 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:27.752 127.0.0.1:54321       7300       FJ-3-7  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:27.755 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:27.763 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:27.768 127.0.0.1:54321       7300      FJ-3-17  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:30.830 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _ntrees: Setting optimal _ntrees to 26 for cross-validation main model based on early stopping of cross-validation models.
+06-07 18:20:30.830 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _stopping_rounds: Disabling convergence-based early stopping for cross-validation main model.
+06-07 18:20:30.909 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:30.918 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: _stopping_metric: Stopping metric is ignored for _stopping_rounds=0.
+06-07 18:20:30.918 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: _stopping_tolerance: Stopping tolerance is ignored for _stopping_rounds=0.
+06-07 18:20:34.738 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _ntrees: Setting optimal _ntrees to 46 for cross-validation main model based on early stopping of cross-validation models.
+06-07 18:20:34.738 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _stopping_rounds: Disabling convergence-based early stopping for cross-validation main model.
+06-07 18:20:34.859 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: _stopping_metric: Stopping metric is ignored for _stopping_rounds=0.
+06-07 18:20:34.859 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: _stopping_tolerance: Stopping tolerance is ignored for _stopping_rounds=0.
+06-07 18:20:35.794 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:35.794 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:35.794 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:35.794 127.0.0.1:54321       7300       FJ-3-7  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:35.794 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:35.814 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:35.821 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:35.821 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:35.832 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:35.832 127.0.0.1:54321       7300       FJ-3-7  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.622 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _ntrees: Setting optimal _ntrees to 21 for cross-validation main model based on early stopping of cross-validation models.
+06-07 18:20:36.622 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _stopping_rounds: Disabling convergence-based early stopping for cross-validation main model.
+06-07 18:20:36.669 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.681 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: _stopping_metric: Stopping metric is ignored for _stopping_rounds=0.
+06-07 18:20:36.681 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: _stopping_tolerance: Stopping tolerance is ignored for _stopping_rounds=0.
+06-07 18:20:36.956 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.956 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.957 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.957 127.0.0.1:54321       7300       FJ-3-7  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.957 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.964 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.964 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.966 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.966 127.0.0.1:54321       7300       FJ-3-7  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:36.966 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.678 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _ntrees: Setting optimal _ntrees to 20 for cross-validation main model based on early stopping of cross-validation models.
+06-07 18:20:37.678 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _stopping_rounds: Disabling convergence-based early stopping for cross-validation main model.
+06-07 18:20:37.740 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.742 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: _stopping_metric: Stopping metric is ignored for _stopping_rounds=0.
+06-07 18:20:37.742 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: _stopping_tolerance: Stopping tolerance is ignored for _stopping_rounds=0.
+06-07 18:20:37.974 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.974 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.974 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.974 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.974 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.980 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.980 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.982 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.982 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:37.982 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:38.619 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _ntrees: Setting optimal _ntrees to 20 for cross-validation main model based on early stopping of cross-validation models.
+06-07 18:20:38.619 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _stopping_rounds: Disabling convergence-based early stopping for cross-validation main model.
+06-07 18:20:38.678 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:38.678 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: _stopping_metric: Stopping metric is ignored for _stopping_rounds=0.
+06-07 18:20:38.678 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: _stopping_tolerance: Stopping tolerance is ignored for _stopping_rounds=0.
+06-07 18:20:41.038 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _ntrees: Setting optimal _ntrees to 40 for cross-validation main model based on early stopping of cross-validation models.
+06-07 18:20:41.038 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _stopping_rounds: Disabling convergence-based early stopping for cross-validation main model.
+06-07 18:20:41.136 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: _stopping_metric: Stopping metric is ignored for _stopping_rounds=0.
+06-07 18:20:41.136 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: _stopping_tolerance: Stopping tolerance is ignored for _stopping_rounds=0.
+06-07 18:20:41.786 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:41.786 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:41.786 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:41.786 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:41.786 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:41.792 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:41.792 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:41.792 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:41.792 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:41.794 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:42.241 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _ntrees: Setting optimal _ntrees to 20 for cross-validation main model based on early stopping of cross-validation models.
+06-07 18:20:42.241 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _stopping_rounds: Disabling convergence-based early stopping for cross-validation main model.
+06-07 18:20:42.282 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:42.282 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: _stopping_metric: Stopping metric is ignored for _stopping_rounds=0.
+06-07 18:20:42.282 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: _stopping_tolerance: Stopping tolerance is ignored for _stopping_rounds=0.
+06-07 18:20:42.761 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: Not counting 1151 rows with weight=0 towards an epoch.
+06-07 18:20:42.761 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: Not counting 1166 rows with weight=0 towards an epoch.
+06-07 18:20:42.761 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: Not counting 1147 rows with weight=0 towards an epoch.
+06-07 18:20:42.762 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: Not counting 1152 rows with weight=0 towards an epoch.
+06-07 18:20:42.762 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: Not counting 1167 rows with weight=0 towards an epoch.
+06-07 18:20:44.140 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _epochs: Setting optimal _epochs to 10.400750950916251 for cross-validation main model based on early stopping of cross-validation models.
+06-07 18:20:44.140 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _stopping_rounds: Disabling convergence-based early stopping for cross-validation main model.
+06-07 18:20:44.184 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: _stopping_metric: Stopping metric is ignored for _stopping_rounds=0.
+06-07 18:20:44.184 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: _stopping_tolerance: Stopping tolerance is ignored for _stopping_rounds=0.
+06-07 18:20:44.554 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:44.554 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:44.554 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:44.554 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:44.554 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:44.557 127.0.0.1:54321       7300      FJ-3-21  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:44.557 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:44.557 127.0.0.1:54321       7300       FJ-3-3  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:44.557 127.0.0.1:54321       7300      FJ-3-29  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:44.557 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: auto_rebalance: Rebalancing valid dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:45.324 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _ntrees: Setting optimal _ntrees to 20 for cross-validation main model based on early stopping of cross-validation models.
+06-07 18:20:45.324 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: _stopping_rounds: Disabling convergence-based early stopping for cross-validation main model.
+06-07 18:20:45.415 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: auto_rebalance: Rebalancing train dataset into 4 chunks. This model won't be reproducible on the different hardware configuration.
+06-07 18:20:45.415 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: _stopping_metric: Stopping metric is ignored for _stopping_rounds=0.
+06-07 18:20:45.415 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: _stopping_tolerance: Stopping tolerance is ignored for _stopping_rounds=0.
+06-07 18:20:45.758 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:45.760 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.767 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.767 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.767 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.767 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.767 127.0.0.1:54321       7300      FJ-3-15  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.772 127.0.0.1:54321       7300      FJ-4-11  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.772 127.0.0.1:54321       7300      FJ-4-27  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.772 127.0.0.1:54321       7300      FJ-4-21  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.772 127.0.0.1:54321       7300       FJ-4-7  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.772 127.0.0.1:54321       7300      FJ-4-15  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:45.779 127.0.0.1:54321       7300      FJ-4-11  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:45.779 127.0.0.1:54321       7300      FJ-4-27  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:45.780 127.0.0.1:54321       7300       FJ-4-7  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:45.780 127.0.0.1:54321       7300      FJ-4-21  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:45.780 127.0.0.1:54321       7300      FJ-4-15  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:47.263 127.0.0.1:54321       7300      FJ-4-15  WARN water.default: Reached maximum number of iterations 68!
+06-07 18:20:47.459 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: Test/Validation dataset is missing column 'XRT_1_AutoML_1_20260607_182025': substituting in a column of NaN
+06-07 18:20:47.524 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:47.530 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300       FJ-3-9  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300      FJ-4-11  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300       FJ-4-7  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300      FJ-4-13  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300      FJ-4-17  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.534 127.0.0.1:54321       7300      FJ-4-19  WARN water.default: lambda_search: disabled when user specified any lambda value(s).
+06-07 18:20:47.557 127.0.0.1:54321       7300      FJ-4-13  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:47.563 127.0.0.1:54321       7300      FJ-4-11  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:47.563 127.0.0.1:54321       7300       FJ-4-7  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:47.563 127.0.0.1:54321       7300      FJ-4-17  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:47.563 127.0.0.1:54321       7300      FJ-4-19  WARN water.default: beta constraint and early_stopping: if both are enabled may degrade model performance.
+06-07 18:20:49.063 127.0.0.1:54321       7300      FJ-4-17  WARN water.default: Reached maximum number of iterations 71!
+06-07 18:20:49.196 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: Test/Validation dataset is missing column 'GBM_5_AutoML_1_20260607_182025': substituting in a column of NaN
+06-07 18:20:49.196 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: Test/Validation dataset is missing column 'GBM_2_AutoML_1_20260607_182025': substituting in a column of NaN
+06-07 18:20:49.196 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: Test/Validation dataset is missing column 'DeepLearning_1_AutoML_1_20260607_182025': substituting in a column of NaN
+06-07 18:20:49.196 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: Test/Validation dataset is missing column 'GBM_3_AutoML_1_20260607_182025': substituting in a column of NaN
+06-07 18:20:49.196 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: Test/Validation dataset is missing column 'GBM_grid_1_AutoML_1_20260607_182025_model_1': substituting in a column of NaN
+06-07 18:20:49.196 127.0.0.1:54321       7300      FJ-2-35  WARN water.default: Test/Validation dataset is missing column 'XRT_1_AutoML_1_20260607_182025': substituting in a column of NaN
+06-07 18:26:36.070 127.0.0.1:54321       7300      FJ-1-11 ERROR water.default: 
+water.exceptions.H2OIllegalArgumentException: unimplemented: GLM supports contribution calculation only with a background frame.
+	at water.H2O.unimpl(H2O.java:1385)
+	at hex.glm.GLMModel.scoreContributions(GLMModel.java:288)
+	at water.api.ModelMetricsHandler$1.compute2(ModelMetricsHandler.java:549)
+	at water.H2O$H2OCountedCompleter.compute(H2O.java:1704)
+	at jsr166y.CountedCompleter.exec(CountedCompleter.java:468)
+	at jsr166y.ForkJoinTask.doExec(ForkJoinTask.java:263)
+	at jsr166y.ForkJoinPool$WorkQueue.runTask(ForkJoinPool.java:976)
+	at jsr166y.ForkJoinPool.runWorker(ForkJoinPool.java:1479)
+	at jsr166y.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:104)
+06-07 18:28:51.674 127.0.0.1:54321       7300      FJ-1-11 ERROR water.default: 
+water.exceptions.H2OIllegalArgumentException: unimplemented: GLM supports contribution calculation only with a background frame.
+	at water.H2O.unimpl(H2O.java:1385)
+	at hex.glm.GLMModel.scoreContributions(GLMModel.java:288)
+	at water.api.ModelMetricsHandler$1.compute2(ModelMetricsHandler.java:549)
+	at water.H2O$H2OCountedCompleter.compute(H2O.java:1704)
+	at jsr166y.CountedCompleter.exec(CountedCompleter.java:468)
+	at jsr166y.ForkJoinTask.doExec(ForkJoinTask.java:263)
+	at jsr166y.ForkJoinPool$WorkQueue.runTask(ForkJoinPool.java:976)
+	at jsr166y.ForkJoinPool.runWorker(ForkJoinPool.java:1479)
+	at jsr166y.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:104)
+06-07 18:29:41.360 127.0.0.1:54321       7300      FJ-1-11 ERROR water.default: 
+water.exceptions.H2OIllegalArgumentException: unimplemented: GLM supports contribution calculation only with a background frame.
+	at water.H2O.unimpl(H2O.java:1385)
+	at hex.glm.GLMModel.scoreContributions(GLMModel.java:288)
+	at water.api.ModelMetricsHandler$1.compute2(ModelMetricsHandler.java:549)
+	at water.H2O$H2OCountedCompleter.compute(H2O.java:1704)
+	at jsr166y.CountedCompleter.exec(CountedCompleter.java:468)
+	at jsr166y.ForkJoinTask.doExec(ForkJoinTask.java:263)
+	at jsr166y.ForkJoinPool$WorkQueue.runTask(ForkJoinPool.java:976)
+	at jsr166y.ForkJoinPool.runWorker(ForkJoinPool.java:1479)
+	at jsr166y.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:104)
